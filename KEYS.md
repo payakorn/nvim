@@ -125,6 +125,11 @@ One family, one logic.
 | `]d` / `[d` | Next / previous diagnostic |
 | `]r` / `[r` | Next / previous reference of this symbol **(custom)** |
 | `]q` / `[q` | Next / previous quickfix item |
+| `]f` / `[f` | Next / previous function (`]F` / `[F` = its end) |
+| `]c` / `[c` | Next / previous class or struct (`]C` / `[C` = its end) |
+| `]a` / `[a` | Next / previous argument |
+| `]l` / `[l` | Next / previous loop (`]L` / `[L` = its end) (custom, replaces location-list `]l`) |
+| `]o` / `[o` | Next / previous if-block (`]O` / `[O` = its end) (custom) |
 | `]h` | Next git hunk |
 | `]t` | Next TODO comment |
 
