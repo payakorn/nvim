@@ -58,3 +58,18 @@ vim.lsp.config("julials", {
   settings = {},
 })
 vim.lsp.enable("julials")
+
+-- Thai (Kedmanee) layout: normal-mode keys act as the US key in the same place
+-- (่ = j, า = k, ส = l, ซ = :), so commands work without switching layout.
+local th = "ๅ1 ๑@ ๒# ภ4 ๓$ ถ5 ๔% ุ6 ู^ ึ7 ฿& ค8 ๕* ต9 ๖( จ0 ๗) ข- ๘_ ช= ๙+ "
+  .. "ๆq ๐Q ไw ำe ฎE พr ฑR ะt ธT ัy ํY ีu ๊U รi ณI นo ฯO ยp ญP บ[ ฐ{ ล] "
+  .. "ฟa ฤA หs ฆS กd ฏD ดf โF เg ฌG ้h ็H ่j ๋J าk ษK สl ศL ว; ซ: ง' ฃ\\ ฅ| "
+  .. "ผz ปx แc ฉC อv ฮV ิb ฺB ืn ์N ทm ม, ฒ< ใ. ฬ> ฝ/ ฦ?"
+local pairs_ = {}
+for pair in th:gmatch("%S+") do
+  local us = pair:sub(-1)
+  local thai = pair:sub(1, -2)
+  if us:match("[,;\\\"]") then us = "\\" .. us end
+  table.insert(pairs_, thai .. us)
+end
+vim.opt.langmap = table.concat(pairs_, ",")
