@@ -138,7 +138,7 @@ as Alt on macOS and are awkward to reach.
 
 ## AI
 
-`copilot.lua` for inline completion, `claudecode.nvim` for the agent.
+Neovim's own Copilot support (`ai.copilot-native`) for inline completion, `claudecode.nvim` for the agent.
 
 | Key | Action |
 | --- | --- |
