@@ -17,6 +17,9 @@ vim.g.ai_cmp = false
 vim.g.lazyvim_python_lsp = "basedpyright"
 vim.g.lazyvim_python_ruff = "ruff"
 
+-- Lua: EmmyLua Analyzer instead of LazyVim's default LuaLS ("lua_ls").
+vim.g.lazyvim_lua_lsp = "emmylua_ls"
+
 -- Julia language server, run from its own environment instead of Mason.
 -- Install once with:
 --   julia --project=~/.julia/environments/lsp/ -e 'using Pkg; Pkg.add("LanguageServer")'
